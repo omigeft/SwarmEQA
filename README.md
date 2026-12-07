@@ -1,23 +1,21 @@
 <h1>SwarmEQA: Multi-UAV Embodied Question Answering</h1>
 
 <p>
-  Maojia Wu, Bairong Zhang, Hangzheng Yu, Qingle Wu, Wei Suo*, Zhenxuan Zeng, Zetong Liu, Peng Wang
+  Maojia Wu<sup>1</sup>, Bairong Zhang<sup>1</sup>, Hangzheng Yu<sup>1</sup>, Qingle Wu<sup>1</sup>, Wei Suo<sup>1,*</sup>, Zhenxuan Zeng<sup>1</sup>, Zetong Liu<sup>1</sup>, Peng Wang<sup>1</sup>
 </p>
 
 <p>
-  School of Computer Science, Northwestern Polytechnical University, China<br/>
-  *Corresponding author
+  <sup>1</sup>School of Computer Science, Northwestern Polytechnical University, China<br/>
+  <sup>*</sup>Corresponding author
 </p>
 
 [![arXiv](https://img.shields.io/badge/arXiv-2610.10421-146DC2.svg)]()
-[![Project Page](assets/project-page-badge-blue.svg)](https://omigeft.github.io/SwarmEQA-Project/)
+[![Project Page](https://img.shields.io/badge/🌐-Project%20Page-blue)](https://omigeft.github.io/SwarmEQA-Project/)
 [![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-146DC2?logo=youtube&logoColor=white)](https://youtu.be/ts_HbM-cApY)
 [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Data-146DC2?logo=huggingface&logoColor=FFD21E)]()
 
-</div>
-
 <div align="center">
-  <img src="assets/intro.pdf" alt="SwarmEQA overview" width="100%"/>
+  <img src="assets/intro.svg" alt="SwarmEQA overview" width="100%"/>
 </div>
 
 ## 📋 ToDo
