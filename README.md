@@ -9,10 +9,10 @@
   <sup>*</sup>Corresponding author
 </p>
 
-[![arXiv](https://img.shields.io/badge/arXiv-2610.10421-146DC2.svg)]()
+<!-- [![arXiv](https://img.shields.io/badge/arXiv-2610.10421-146DC2.svg)]() -->
 [![Project Page](https://img.shields.io/badge/🌐-Project%20Page-blue)](https://omigeft.github.io/SwarmEQA-Project/)
 [![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-146DC2?logo=youtube&logoColor=white)](https://youtu.be/ts_HbM-cApY)
-[![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Data-146DC2?logo=huggingface&logoColor=FFD21E)]()
+<!-- [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Data-146DC2?logo=huggingface&logoColor=FFD21E)]() -->
 
 <div align="center">
   <img src="assets/intro.svg" alt="SwarmEQA overview" width="100%"/>
