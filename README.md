@@ -9,7 +9,7 @@
   <sup>*</sup>Corresponding author
 </p>
 
-<!-- [![arXiv](https://img.shields.io/badge/arXiv-2610.10421-146DC2.svg)]() -->
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08833-146DC2.svg)](https://arxiv.org/abs/2612.08833)
 [![Project Page](https://img.shields.io/badge/🌐-Project%20Page-blue)](https://omigeft.github.io/SwarmEQA-Project/)
 [![YouTube Demo](https://img.shields.io/badge/YouTube-Video%20Demo-146DC2?logo=youtube&logoColor=white)](https://youtu.be/ts_HbM-cApY)
 <!-- [![Hugging Face Dataset](https://img.shields.io/badge/Hugging%20Face-Data-146DC2?logo=huggingface&logoColor=FFD21E)]() -->
@@ -28,4 +28,13 @@
 If you find SwarmEQA useful in your research or applications, please consider citing it with the following BibTeX entry:
 
 ```bibtex
+@misc{wu2026swarmeqamultiuavembodiedquestion,
+      title={SwarmEQA: Multi-UAV Embodied Question Answering}, 
+      author={Maojia Wu and Bairong Zhang and Hangzheng Yu and Qingle Wu and Wei Suo and Zhenxuan Zeng and Zetong Liu and Peng Wang},
+      year={2026},
+      eprint={2612.08833},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2612.08833}, 
+}
 ```
