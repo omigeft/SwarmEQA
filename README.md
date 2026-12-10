@@ -18,6 +18,11 @@
   <img src="assets/intro.svg" alt="SwarmEQA overview" width="100%"/>
 </div>
 
+## 📢 News
+
+- [2026.12.08] Our [paper](https://arxiv.org/abs/2612.08833), [project website](https://omigeft.github.io/SwarmEQA-Project/), and [demo video](https://youtu.be/ts_HbM-cApY) are now available!
+
+
 ## 📋 ToDo
 
 - [ ] Release the dataset
